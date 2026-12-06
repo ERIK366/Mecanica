@@ -10,7 +10,7 @@
         <li><a href="${pageContext.request.contextPath}${URL_BASE}/VeiculoControlador?opcao=cancelar">VEICULO</a></li>
         <li><a href="${pageContext.request.contextPath}${URL_BASE}/PagamentoControlador?opcao=cancelar">PAGAMENTO</a></li>
         <li><a href="${pageContext.request.contextPath}${URL_BASE}/OrdemServicoControlador?opcao=cancelar">ORDEM DE SERVIÇO</a></li>
-        <li><a href="${pageContext.request.contextPath}${URL_BASE}/PagamentoControlador?opcao=cancelar">FUNCIONARIO</a></li>
+        <li><a href="${pageContext.request.contextPath}${URL_BASE}/FuncionarioControlador?opcao=cancelar">FUNCIONARIO</a></li>
         <li><a href="${pageContext.request.contextPath}${URL_BASE}/AgendamentoControlador?opcao=cancelar">AGENDAMENTO</a></li>
         <li><a href="${pageContext.request.contextPath}${URL_BASE}/ServicosOrdemServicoControlador?opcao=cancelar">SERVIÇOS POR VEICULO</a></li>
         <c:if test="${empty sessionScope.usuarioLogado}">
