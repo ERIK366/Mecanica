@@ -1,0 +1,67 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 12 de mar de 2026, 13:17:55
+    Author     : 16247851669
+*/
+/*
+=====================================================
+NAV - MENU PRINCIPAL
+=====================================================
+*/
+nav {
+    background: linear-gradient(to right, #000000, #8b0000);
+    padding: 12px 0; /* reduzido de 20px — menos altura ocupada */
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.5);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;           /* permite quebrar linha sem forçar overflow */
+    justify-content: center;
+    gap: 6px;                  /* reduzido de 25px — itens mais próximos */
+    row-gap: 4px;               /* espaço entre as duas linhas do menu */
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-size: 14px;            /* reduzido de 22px — a mudança principal que você pediu */
+    letter-spacing: 0.3px;
+    padding: 8px 14px;          /* reduzido de 15px 30px */
+    border-radius: 8px;
+    transition: 0.3s;
+    background-color: transparent;
+    white-space: nowrap;        /* evita quebrar "ORDEM DE SERVIÇO" no meio */
+}
+
+/* efeito ao passar o mouse */
+nav ul li a:hover {
+    background-color: red;
+    color: white;
+    box-shadow: 0px 0px 10px red;
+}
+
+/* link ativo */
+nav ul li a:active {
+    background-color: #550000;
+}
+
+/* Telas pequenas: reduz ainda mais para não espremer */
+@media (max-width: 600px) {
+    nav ul li a {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+}
